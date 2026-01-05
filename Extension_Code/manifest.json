@@ -1,0 +1,26 @@
+{
+  "name": "Hello Extensions of the World",
+  "description": "Base Level Extension",
+  "version": "1.0",
+  "manifest_version": 3,
+    "permissions": [
+    "contextMenus",
+    "storage",
+    "sidePanel"
+  ],
+  "side_panel": {
+    "default_path": "hello.html"
+  },
+  "host_permissions": [
+    "http://127.0.0.1:8000/*"
+  ],
+    "background": {
+    "service_worker": "sample.js"
+  },
+  "action": {
+    "default_icon": "hello_extensions.png"
+  },
+    "icons": {
+    "16": "hello_extensions.png"
+  }
+}
