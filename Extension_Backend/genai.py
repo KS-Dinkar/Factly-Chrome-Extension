@@ -8,7 +8,7 @@ from verifications import update_user_verifications,validate_user_has_credits
 
 
 # 1. Setup
-client = genai.Client(api_key="AIzaSyB9Od7aC8pd19CgvEeEjbGfGv7DwOVsrQo")
+client = genai.Client(api_key="Add_Your_Own")
 
 # Define the structure for Pass 2
 from pydantic import BaseModel
@@ -86,3 +86,4 @@ def verify_with_two_pass(text:str,user_id: str,db:Session):
     return report
 
 # Execute
+
